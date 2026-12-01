@@ -1,6 +1,8 @@
 from pypdf import PdfReader
 
-CHUNK_SIZE = 800
+CHUNK_SIZE = 800   # best: Retrieval 13/13, Answers 12/15
+# CHUNK_SIZE = 400   # Retrieval 12/13, Answers 10/15
+# CHUNK_SIZE = 1200  # Retrieval 13/13, Answers 10/15
 OVERLAP = 100
 
 
